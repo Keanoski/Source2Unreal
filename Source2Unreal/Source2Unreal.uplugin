@@ -1,0 +1,24 @@
+{
+	"FileVersion": 3,
+	"Version": 5,
+	"VersionName": "1.4",
+	"FriendlyName": "Source2Unreal.keano",
+	"Description": "Imports Counter-Strike 2 maps, Hammer files (.vmap) as well as compiled maps (.vpk), as Unreal levels: geometry, displacement, prefabs, instances, props, smart props, animated models, materials, overlays, cables, lights and entities.",
+	"Category": "Importers",
+	"CreatedBy": ".keano",
+	"CreatedByURL": "",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"EngineVersion": "5.7.0",
+	"CanContainContent": false,
+	"IsBetaVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "Source2Unreal",
+			"Type": "Editor",
+			"LoadingPhase": "Default",
+			"PlatformAllowList": [ "Win64", "Linux", "Mac" ]
+		}
+	]
+}
