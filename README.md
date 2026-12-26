@@ -228,12 +228,11 @@ A new import keeps the animated meshes it already made. To rebuild one, delete i
   unreal.VmapImportLibrary.import_vmap(r"C:\path\to\de_example.vmap")
   ```
 
-- Coming from the old **CS2 VMAP Importer**? Remove its `CS2VmapImporter` folder from `Plugins` first. The two can't be installed together.
 
 </details>
 
 ## Credits and rights
 
-Made by **.keano**. The game files are unpacked with [Source 2 Viewer](https://s2v.app).
+Made by [.keano](https://steamcommunity.com/id/_keano/). The game files are unpacked with [Source 2 Viewer](https://s2v.app).
 
-This is a fan project. It is not made or approved by Valve or Epic Games, and it contains no game files. Maps, models and textures still belong to the people who made them, so ask before you share or publish someone else's work.
+This is an independent project. It is not made or approved by Valve or Epic Games, and it contains no game files. Maps, models and textures still belong to the people who made them, so ask before you share or publish someone else's work.
