@@ -1,4 +1,4 @@
-# Source2Unreal.keano
+# Source2Unreal
 
 **Turn a Counter-Strike 2 map into an Unreal Engine 5.7 level.** Pick a map, click Import, and fly around in it.
 
